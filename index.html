@@ -1,0 +1,64 @@
+"use client";
+</main>
+
+
+{/* フッター */}
+<footer className="bg-gray-100 text-center p-6 mt-12 border-t">
+<p className="text-sm text-gray-600">© 2025 浜田高校</p>
+</footer>
+</div>
+);
+}
+
+
+// 各ページ
+if (page === "jugyo") {
+return (
+<DetailLayout title="体験授業" setPage={setPage}>
+<ul className="list-disc pl-6 space-y-2">
+<li>国語（現代文・古典）</li>
+<li>数学</li>
+<li>英語</li>
+<li>理科（生物・化学）</li>
+</ul>
+<p className="mt-4">高校の授業を先取り体験！先生や先輩が丁寧に教えます。</p>
+</DetailLayout>
+);
+}
+
+
+if (page === "bukatsu") {
+return (
+<DetailLayout title="部活動体験" setPage={setPage}>
+<p className="mb-4">浜田高校にはさまざまな部活動があります。気になる部活を体験しよう！</p>
+<ul className="list-disc pl-6 space-y-2">
+<li>野球部</li>
+<li>サッカー部</li>
+<li>バスケットボール部</li>
+<li>吹奏楽部</li>
+<li>美術部</li>
+<li>茶道部</li>
+<li>その他多数！</li>
+</ul>
+</DetailLayout>
+);
+}
+
+
+if (page === "taidan") {
+return (
+<DetailLayout title="高校生との対談" setPage={setPage}>
+<p className="mb-4">実際に浜田高校に通う先輩たちと直接話してみよう！</p>
+<ul className="list-disc pl-6 space-y-2">
+<li>勉強と部活の両立について</li>
+<li>高校生活の楽しみ方</li>
+<li>受験の体験談</li>
+</ul>
+<p className="mt-4">先輩たちのリアルな声を聞ける貴重な機会です。</p>
+</DetailLayout>
+);
+}
+
+
+return null;
+}
